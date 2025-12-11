@@ -1,0 +1,6 @@
+workflows:
+  build:
+    name: Dummy Workflow
+    max_build_duration: 60
+    scripts:
+      - echo "Hello from Codemagic"
